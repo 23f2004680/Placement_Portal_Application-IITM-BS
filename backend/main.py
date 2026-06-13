@@ -85,16 +85,6 @@ def home():
     return "Welcome to the Trekking API", 200
 
 
-class Home():
-    def welcome(self):
-        return "Welcome to the new Trekking API", 200
-
-
-house_api = Home()
-@app.route('/api/class', methods=['GET'])
-def home_class():
-    return house_api.get()
-
 
 
 
