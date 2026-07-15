@@ -1,1 +1,1 @@
-# trekking-management-application
+# placement-portal-app
