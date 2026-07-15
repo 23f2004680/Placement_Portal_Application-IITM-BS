@@ -1,0 +1,129 @@
+:root {
+  --primary: #2563eb;
+  --success: #16a34a;
+  --danger: #dc2626;
+  --warning: #f59e0b;
+  --dark: #1f2937;
+  --light: #f8fafc;
+  --card: #ffffff;
+}
+
+body {
+  background: var(--light);
+}
+
+/* Header */
+
+.admin-header {
+  background: white;
+
+  border-radius: 18px;
+
+  padding: 25px;
+
+  margin-bottom: 25px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Dashboard cards */
+
+.dashboard-card {
+  border: none;
+
+  border-radius: 18px;
+
+  transition: 0.3s;
+
+  cursor: pointer;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.dashboard-card i {
+  font-size: 38px;
+}
+
+.card-number {
+  font-size: 34px;
+
+  font-weight: 700;
+}
+
+.card-title {
+  color: #6b7280;
+}
+
+/* Tabs */
+
+.nav-pills .nav-link {
+  border-radius: 12px;
+
+  margin-right: 10px;
+
+  font-weight: 600;
+}
+
+.nav-pills .nav-link.active {
+  background: #2563eb;
+}
+
+/* Cards */
+
+.section-card {
+  border: none;
+
+  border-radius: 18px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Tables */
+
+.table {
+  margin-bottom: 0;
+}
+
+.table thead {
+  background: #eff6ff;
+}
+
+.table-hover tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Badges */
+
+.badge {
+  font-size: 13px;
+
+  padding: 8px 12px;
+}
+
+/* Buttons */
+
+.btn {
+  border-radius: 10px;
+}
+
+/* Search */
+
+.search-box {
+  border-radius: 12px;
+}
+
+/* Empty state */
+
+.empty-state {
+  padding: 40px;
+
+  text-align: center;
+
+  color: #9ca3af;
+}
